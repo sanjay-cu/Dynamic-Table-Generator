@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Table</title>
+    <link rel="stylesheet" href="table.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <h1>🎓 Student Manager</h1>
+
+        <div class="form-card">
+            <input type="text" id="name" placeholder="Name">
+            <input type="number" id="age" placeholder="Age">
+            <input type="text" id="course" placeholder="Course">
+            <button id="addBtn">Add Student</button>
+        </div>
+
+        <div class="table-card">
+            <table id="studentTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <a href="index.html" class="nav-btn">← Back to Gallery</a>
+    </div>
+
+    <script src="table.js"></script>
+</body>
+</html>
